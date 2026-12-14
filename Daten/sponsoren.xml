@@ -1,0 +1,138 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<zusagen lauf="Treppenlauf 2027">
+    <zusage startnummer="1">
+        <sponsor>Leiterplattenwerk Datenfurt GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">5,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">100,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="2">
+        <sponsor>Elektrobau Dreyerhoff GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">4,50</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">30,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="3">
+        <sponsor>Omnibuswerkstatt Kampmann GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">4,50</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">100,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="3">
+        <sponsor>Förderverein des Berufskollegs</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">5,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">30,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="5">
+        <sponsor>Systemhaus Averbeck GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">5,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">60,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="6">
+        <sponsor>ibbtown lab GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">3,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">30,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="6">
+        <sponsor>Förderverein des Berufskollegs</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">4,50</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">30,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="7">
+        <sponsor>Leiterplattenwerk Datenfurt GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">4,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">100,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="9">
+        <sponsor>Omnibuswerkstatt Kampmann GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">3,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">30,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="9">
+        <sponsor>Förderverein des Berufskollegs</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">4,50</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">80,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="10">
+        <sponsor>Kühlhaus Brameyer GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">4,50</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">30,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="11">
+        <sponsor>Systemhaus Averbeck GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">3,50</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">80,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="12">
+        <sponsor>Förderverein des Berufskollegs</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">3,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">100,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="13">
+        <sponsor>Leiterplattenwerk Datenfurt GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">3,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">30,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="14">
+        <sponsor>Elektrobau Dreyerhoff GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">5,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">40,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="15">
+        <sponsor>Omnibuswerkstatt Kampmann GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">4,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">40,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="15">
+        <sponsor>Förderverein des Berufskollegs</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">4,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">100,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="17">
+        <sponsor>Systemhaus Averbeck GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">3,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">80,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="18">
+        <sponsor>ibbtown lab GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">3,50</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">30,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="18">
+        <sponsor>Förderverein des Berufskollegs</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">3,50</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">100,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="19">
+        <sponsor>Leiterplattenwerk Datenfurt GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">3,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">100,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="21">
+        <sponsor>Omnibuswerkstatt Kampmann GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">3,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">60,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="21">
+        <sponsor>Förderverein des Berufskollegs</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">3,50</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">40,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="22">
+        <sponsor>Kühlhaus Brameyer GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">4,50</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">60,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="23">
+        <sponsor>Systemhaus Averbeck GmbH</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">5,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">30,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="24">
+        <sponsor>Förderverein des Berufskollegs</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">3,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">80,00</hoechstbetrag>
+    </zusage>
+    <zusage startnummer="99">
+        <sponsor>TecWerk IT-Solutions GmbH &amp; Co. KG</sponsor>
+        <betrag_je_10_punkte waehrung="EUR">4,00</betrag_je_10_punkte>
+        <hoechstbetrag waehrung="EUR">60,00</hoechstbetrag>
+    </zusage>
+</zusagen>

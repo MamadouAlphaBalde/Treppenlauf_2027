@@ -1,0 +1,209 @@
+{
+  "lauf": "Treppenlauf 2027",
+  "angemeldet": 24,
+  "abgelehnt": {
+    "zeilen": 2,
+    "scans": 5,
+    "zusagen": 1
+  },
+  "korrekturen": {
+    "klasse_geaendert": 1,
+    "zusage_geloescht": 1
+  },
+  "punkte_gesamt": 2050,
+  "spende_gesamt": 721.0,
+  "rangliste": [
+    {
+      "platz": 1,
+      "startnummer": 13,
+      "vorname": "Malik",
+      "klasse": "ITM1",
+      "punkte": 200,
+      "spende": 30
+    },
+    {
+      "platz": 2,
+      "startnummer": 22,
+      "vorname": "Vera",
+      "klasse": "ITM1",
+      "punkte": 185,
+      "spende": 60
+    },
+    {
+      "platz": 3,
+      "startnummer": 8,
+      "vorname": "Hanna",
+      "klasse": "ITM2",
+      "punkte": 170,
+      "spende": 0
+    },
+    {
+      "platz": 4,
+      "startnummer": 3,
+      "vorname": "Carla",
+      "klasse": "ITM3",
+      "punkte": 140,
+      "spende": 93
+    },
+    {
+      "platz": 5,
+      "startnummer": 18,
+      "vorname": "Rosa",
+      "klasse": "ITM3",
+      "punkte": 130,
+      "spende": 75.5
+    },
+    {
+      "platz": 6,
+      "startnummer": 6,
+      "vorname": "Fatima",
+      "klasse": "ITM3",
+      "punkte": 125,
+      "spende": 60
+    },
+    {
+      "platz": 7,
+      "startnummer": 11,
+      "vorname": "Kian",
+      "klasse": "ITM2",
+      "punkte": 110,
+      "spende": 38.5
+    },
+    {
+      "platz": 8,
+      "startnummer": 20,
+      "vorname": "Tilda",
+      "klasse": "ITM2",
+      "punkte": 110,
+      "spende": 0
+    },
+    {
+      "platz": 9,
+      "startnummer": 16,
+      "vorname": "Pia",
+      "klasse": "ITM1",
+      "punkte": 100,
+      "spende": 0
+    },
+    {
+      "platz": 10,
+      "startnummer": 1,
+      "vorname": "Aylin",
+      "klasse": "ITM1",
+      "punkte": 90,
+      "spende": 45
+    },
+    {
+      "platz": 11,
+      "startnummer": 9,
+      "vorname": "Ilias",
+      "klasse": "ITM3",
+      "punkte": 90,
+      "spende": 67.5
+    },
+    {
+      "platz": 12,
+      "startnummer": 24,
+      "vorname": "Yara",
+      "klasse": "ITM3",
+      "punkte": 85,
+      "spende": 24
+    },
+    {
+      "platz": 13,
+      "startnummer": 15,
+      "vorname": "Oskar",
+      "klasse": "ITM3",
+      "punkte": 80,
+      "spende": 64
+    },
+    {
+      "platz": 14,
+      "startnummer": 5,
+      "vorname": "Emil",
+      "klasse": "ITM2",
+      "punkte": 75,
+      "spende": 35
+    },
+    {
+      "platz": 15,
+      "startnummer": 12,
+      "vorname": "Lea",
+      "klasse": "ITM1",
+      "punkte": 65,
+      "spende": 18
+    },
+    {
+      "platz": 16,
+      "startnummer": 2,
+      "vorname": "Ben",
+      "klasse": "ITM2",
+      "punkte": 60,
+      "spende": 27
+    },
+    {
+      "platz": 17,
+      "startnummer": 21,
+      "vorname": "Umut",
+      "klasse": "ITM3",
+      "punkte": 60,
+      "spende": 39
+    },
+    {
+      "platz": 18,
+      "startnummer": 17,
+      "vorname": "Quentin",
+      "klasse": "ITM2",
+      "punkte": 50,
+      "spende": 15
+    },
+    {
+      "platz": 19,
+      "startnummer": 7,
+      "vorname": "Gregor",
+      "klasse": "ITM1",
+      "punkte": 45,
+      "spende": 16
+    },
+    {
+      "platz": 20,
+      "startnummer": 19,
+      "vorname": "Samir",
+      "klasse": "ITM1",
+      "punkte": 35,
+      "spende": 9
+    },
+    {
+      "platz": 21,
+      "startnummer": 4,
+      "vorname": "Deniz",
+      "klasse": "ITM1",
+      "punkte": 30,
+      "spende": 0
+    },
+    {
+      "platz": 22,
+      "startnummer": 10,
+      "vorname": "Jule",
+      "klasse": "ITM1",
+      "punkte": 15,
+      "spende": 4.5
+    },
+    {
+      "platz": 23,
+      "startnummer": 14,
+      "vorname": "Nora",
+      "klasse": "ITM2",
+      "punkte": 0,
+      "spende": 0
+    },
+    {
+      "platz": 24,
+      "startnummer": 23,
+      "vorname": "Wim",
+      "klasse": "ITM2",
+      "punkte": 0,
+      "spende": 0
+    }
+  ]
+}

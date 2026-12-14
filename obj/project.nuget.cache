@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZKY+SY+P2RY=",
+  "success": true,
+  "projectFilePath": "C:\\git\\Treppenlauf_2027_Mamadou_Lenn\\Treppenlauf_2027_Mamadou_Lenn\\Treppenlauf_2027_Mamadou_Lenn.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\BaldeM\\.nuget\\packages\\barcoder\\2.0.0\\barcoder.2.0.0.nupkg.sha512",
+    "C:\\Users\\BaldeM\\.nuget\\packages\\microsoft.data.sqlite\\11.0.1\\microsoft.data.sqlite.11.0.1.nupkg.sha512",
+    "C:\\Users\\BaldeM\\.nuget\\packages\\microsoft.data.sqlite.core\\11.0.1\\microsoft.data.sqlite.core.11.0.1.nupkg.sha512",
+    "C:\\Users\\BaldeM\\.nuget\\packages\\microsoft.win32.systemevents\\6.0.0\\microsoft.win32.systemevents.6.0.0.nupkg.sha512",
+    "C:\\Users\\BaldeM\\.nuget\\packages\\qrcoder\\1.9.0\\qrcoder.1.9.0.nupkg.sha512",
+    "C:\\Users\\BaldeM\\.nuget\\packages\\questpdf\\2024.10.3\\questpdf.2024.10.3.nupkg.sha512",
+    "C:\\Users\\BaldeM\\.nuget\\packages\\questpdf.barcodes\\2024.10.3\\questpdf.barcodes.2024.10.3.nupkg.sha512",
+    "C:\\Users\\BaldeM\\.nuget\\packages\\sqlite\\3.53.4\\sqlite.3.53.4.nupkg.sha512",
+    "C:\\Users\\BaldeM\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\3.0.5\\sqlitepclraw.bundle_e_sqlite3.3.0.5.nupkg.sha512",
+    "C:\\Users\\BaldeM\\.nuget\\packages\\sqlitepclraw.config.e_sqlite3\\3.0.5\\sqlitepclraw.config.e_sqlite3.3.0.5.nupkg.sha512",
+    "C:\\Users\\BaldeM\\.nuget\\packages\\sqlitepclraw.core\\3.0.5\\sqlitepclraw.core.3.0.5.nupkg.sha512",
+    "C:\\Users\\BaldeM\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\3.0.5\\sqlitepclraw.provider.e_sqlite3.3.0.5.nupkg.sha512",
+    "C:\\Users\\BaldeM\\.nuget\\packages\\svglib\\1.0.0.3\\svglib.1.0.0.3.nupkg.sha512",
+    "C:\\Users\\BaldeM\\.nuget\\packages\\system.drawing.common\\6.0.0\\system.drawing.common.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
